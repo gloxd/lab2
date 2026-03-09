@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "nbswZ/VM89TnTU76o+WX3KqEHkxXJ770IMOCpe7mPm1u0rXVCQAqc/qyQKGhVnnfrbL0ytPmS9+AQAIlREHkXw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Misha\\source\\repos\\lab2\\lab2\\lab2.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Misha\\.nuget\\packages\\fsharp.core\\8.0.200\\fsharp.core.8.0.200.nupkg.sha512"
+  ],
+  "logs": []
+}
